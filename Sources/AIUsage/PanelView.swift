@@ -195,7 +195,7 @@ struct AccountSection: View {
                     .contentShape(Rectangle())
                     .onTapGesture { chart.toggle(key) }
                 if chart.key == key {
-                    UsageChartPanel(history: history[w.label], now: now, remaining: remaining, selection: chart)
+                    UsageChartPanel(windows: history, label: w.label, accountID: status.id, now: now, remaining: remaining, selection: chart)
                         .padding(.bottom, 2)
                 }
             }
